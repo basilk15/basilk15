@@ -26,7 +26,7 @@
 
 <table align="center" width="90%">
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="bottom">
       <a href="https://github.com/basilk15/serial-monitor">
         <img src="https://raw.githubusercontent.com/basilk15/baudtide/main/src/assets/signaldeck-mark.png" width="180" alt="BaudTide logo" />
         <br /><br />
@@ -35,18 +35,18 @@
       <br />
       <sub>Linux serial monitor & multi-port logger for embedded development.</sub>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="bottom">
       <a href="https://github.com/basilk15/infratic">
         <img src="https://raw.githubusercontent.com/basilk15/infratic/main/newlogo-removebg-preview.png" width="210" alt="Infratic logo" />
         <br /><br />
         <strong>Infratic</strong>
       </a>
       <br />
-      <sub>Desktop infrastructure control for modern Linux operations.</sub>
+      <sub>Desktop infrastructure control for modern Linux<br />operations.</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="bottom">
       <br />
       <a href="https://github.com/basilk15/Wpify">
         <img src="https://raw.githubusercontent.com/basilk15/Wpify/main/assets/wpify-logo-transparent.png" width="180" alt="Wpify logo" />
@@ -56,7 +56,7 @@
       <br />
       <sub>Local automation platform with WhatsApp workflows and scheduling.</sub>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="bottom">
       <br />
       <a href="https://github.com/basilk15/awsome">
         <img src="https://raw.githubusercontent.com/basilk15/awsome/main/docs/assets/awsome-logo-transparent.png" width="180" alt="awsome logo" />
@@ -64,7 +64,7 @@
         <strong>awsome</strong>
       </a>
       <br />
-      <sub>Interactive AWS infrastructure topology visualizer.</sub>
+      <sub>Interactive AWS infrastructure topology<br />visualizer.</sub>
     </td>
   </tr>
     <td colspan="2" align="center" valign="top">

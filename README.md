@@ -28,7 +28,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/basilk15/serial-monitor">
-        <img src="https://raw.githubusercontent.com/basilk15/baudtide/main/src/assets/signaldeck-mark.png" width="92" alt="BaudTide logo" />
+        <img src="https://raw.githubusercontent.com/basilk15/baudtide/main/src/assets/signaldeck-mark.png" width="180" alt="BaudTide logo" />
         <br /><br />
         <strong>BaudTide</strong>
       </a>

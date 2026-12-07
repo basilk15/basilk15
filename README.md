@@ -13,7 +13,7 @@
 <br />
 
 <p align="center">
-  <img src="assets/fluid-core.gif" width="100%" alt="Cyan and violet currents swirl inside a hexagon as pulses travel along circuit traces." />
+  <img src="assets/ideas-to-products.gif" width="100%" alt="The word Ideas flows into a cyan and violet fluid core from the left. Products emerges on the right." />
 </p>
 
 <div align="center">

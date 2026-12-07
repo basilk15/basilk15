@@ -13,7 +13,7 @@
 <br />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/basilk15/basilk15/main/assets/terminal-card.svg" width="100%" alt="Basil Khowaja terminal profile" />
+  <img src="assets/fluid-core.gif" width="100%" alt="Cyan and violet currents swirl inside a hexagon as pulses travel along circuit traces." />
 </p>
 
 <div align="center">

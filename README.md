@@ -13,7 +13,7 @@
 <br />
 
 <p align="center">
-  <img src="assets/ideas-to-products.gif" width="100%" alt="The word Ideas flows into a cyan and violet fluid core from the left. Products emerges on the right." />
+  <img src="assets/github-projects-artwork.png" width="100%" alt="An IoT sensor sends a cyan waveform into a cloud network, with a violet link between two peers." />
 </p>
 
 <div align="center">
